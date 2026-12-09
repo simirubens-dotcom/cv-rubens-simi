@@ -135,7 +135,7 @@ button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
 /* ---------- PÁGINAS ---------- */
 /* ---------- ABAS PRINCIPAIS (abaixo do carrossel) ---------- */
 .abas{position:sticky;top:52px;z-index:35;background:var(--bg);border-bottom:2px solid var(--fg);padding:14px 0 0}
-.abas-in{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;
+.abas-in{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;
   width:min(100% - 32px,1200px);margin-inline:auto;padding-bottom:14px}
 .aba{display:flex;flex-direction:column;align-items:flex-start;gap:1px;text-align:left;
   padding:12px 15px 13px;background:var(--sup);border:1.5px solid var(--linha-2);border-left:4px solid var(--linha-2);
@@ -206,6 +206,14 @@ button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
 .card .meta{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px;align-items:center}
 .tag{font-family:var(--mono);font-size:10.5px;color:var(--fg-2);border:1px solid var(--linha-2);padding:3px 7px;background:var(--sup-2)}
 .tag.pasta{color:var(--fg-3)}
+
+/* ---------- HABILIDADES ---------- */
+.habs{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:10px;padding-bottom:14px}
+.hab{border:1px solid var(--linha-2);border-left:3px solid var(--azul);background:var(--sup);padding:14px 16px 15px}
+.hab h3{font-size:16px;font-weight:700;letter-spacing:-.015em}
+.hab p{font-family:var(--serif);font-size:14.5px;line-height:1.5;color:var(--fg-2);margin:4px 0 10px}
+.hab .meta{display:flex;flex-wrap:wrap;gap:5px}
+.hab .tag b{color:var(--azul);font-weight:700}
 
 /* ---------- INTEGRAÇÕES ---------- */
 .ints{border-top:1px solid var(--linha)}
@@ -347,6 +355,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
       <span class="n">3</span><span class="t">Produtos</span>
       <span class="s">autorais, do banco à tela</span>
     </button>
+    <button class="aba" role="tab" data-r="habilidades" aria-selected="false">
+      <span class="n">20+</span><span class="t">Habilidades</span>
+      <span class="s">linguagens e frameworks</span>
+    </button>
     <button class="aba" role="tab" data-r="contato" aria-selected="false">
       <span class="n seta" aria-hidden="true">→</span><span class="t">Contato</span>
       <span class="s">disponível para projetos</span>
@@ -402,6 +414,50 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
   <div class="wrap md">
     <nav class="indice" id="indice-prod" aria-label="Produtos autorais"></nav>
     <div id="painel-prod"></div>
+  </div>
+</section>
+
+<!-- ================= HABILIDADES ================= -->
+<section class="pg" data-pg="habilidades">
+  <div class="wrap pg-cab">
+    <div class="num">§&nbsp;05</div>
+    <div>
+      <h2>Habilidades técnicas</h2>
+      <p>Todas as linguagens e ferramentas que já coloquei em produção, em qualquer projeto —
+      do fonte do ERP ao aplicativo, do banco de dados à automação. Em destaque, as de uso diário.</p>
+    </div>
+  </div>
+  <div class="wrap habs">
+    <article class="hab">
+      <h3>ERP TOTVS</h3>
+      <p>Base de tudo: customização, integração e reengenharia de módulos do Protheus e do Fluig.</p>
+      <div class="meta"><span class="tag"><b>AdvPL</b></span><span class="tag"><b>TLPP</b></span><span class="tag">MVC</span><span class="tag">REST TLPP</span><span class="tag">ExecAuto</span><span class="tag">TReport</span><span class="tag">PO-UI</span><span class="tag">Fluig (JS + FreeMarker)</span><span class="tag">TIR</span></div>
+    </article>
+    <article class="hab">
+      <h3>Back-end e linguagens</h3>
+      <p>APIs, serviços, robôs e integrações fora do ERP.</p>
+      <div class="meta"><span class="tag"><b>Python</b></span><span class="tag"><b>TypeScript</b></span><span class="tag"><b>JavaScript / Node.js</b></span><span class="tag"><b>Java</b></span><span class="tag">C#</span><span class="tag">VB.NET</span><span class="tag">PHP</span><span class="tag">Express</span><span class="tag">FastAPI</span><span class="tag">Flask</span></div>
+    </article>
+    <article class="hab">
+      <h3>Front-end e mobile</h3>
+      <p>Portais, protótipos navegáveis, painéis e aplicativos.</p>
+      <div class="meta"><span class="tag"><b>HTML</b></span><span class="tag"><b>CSS / SCSS</b></span><span class="tag"><b>React</b></span><span class="tag"><b>Angular</b></span><span class="tag">Next.js</span><span class="tag">Vite</span><span class="tag">Tailwind CSS</span><span class="tag">RxJS</span><span class="tag"><b>React Native</b></span><span class="tag">Expo</span><span class="tag">Electron</span></div>
+    </article>
+    <article class="hab">
+      <h3>Dados</h3>
+      <p>Consultas, views e cargas sobre bases de ERP e plataformas analíticas.</p>
+      <div class="meta"><span class="tag"><b>SQL</b></span><span class="tag">SQL Server</span><span class="tag">Oracle</span><span class="tag">PostgreSQL</span><span class="tag">SQLite</span><span class="tag">Microsoft Fabric</span><span class="tag">PySpark / Jupyter</span><span class="tag">Pandas</span><span class="tag">JSON</span><span class="tag">XML / XSD / WSDL</span><span class="tag">YAML</span></div>
+    </article>
+    <article class="hab">
+      <h3>Automação e DevOps</h3>
+      <p>Scripts, testes de tela, pipelines e versionamento.</p>
+      <div class="meta"><span class="tag"><b>PowerShell</b></span><span class="tag">Bash</span><span class="tag">Batch</span><span class="tag">VBScript</span><span class="tag"><b>Git / GitHub</b></span><span class="tag">GitHub Actions</span><span class="tag">Playwright</span><span class="tag">Vitest</span></div>
+    </article>
+    <article class="hab">
+      <h3>IA e mídia</h3>
+      <p>Agentes de IA no fluxo de desenvolvimento e vídeos de demonstração gerados por código.</p>
+      <div class="meta"><span class="tag"><b>Claude / Anthropic SDK</b></span><span class="tag">OpenAI SDK</span><span class="tag">MCP</span><span class="tag">Remotion</span></div>
+    </article>
   </div>
 </section>
 
